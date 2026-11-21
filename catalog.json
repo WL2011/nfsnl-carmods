@@ -514,24 +514,24 @@
      "tags": "cars_ferrari_296_gtb full_game rest_of_game",
      "mod": {
       "length": 40605,
-      "installed": 5046272,
+      "installed": 11198464,
       "truncated": 40605,
-      "md5": "b57e1a2c80b49be11a09d1237d05b4fe",
+      "md5": "d11b152b06e3990d387d266fd3faebbc",
       "hashes": [
-       "b57e1a2c80b49be11a09d1237d05b4fe"
+       "d11b152b06e3990d387d266fd3faebbc"
       ],
       "cabs": [
        {
         "name": "1.cab",
-        "file": "176571d77aa1a4996a1ea82c1932bcd1.cab",
-        "size": 1176548,
-        "md5": "176571d77aa1a4996a1ea82c1932bcd1"
+        "file": "07a2511732f92c28014a946abc2caf4b.cab",
+        "size": 1228740,
+        "md5": "07a2511732f92c28014a946abc2caf4b"
        },
        {
         "name": "2.cab",
-        "file": "1f62f58b772f9647eccdb69a5d2eaa1e.cab",
-        "size": 490000,
-        "md5": "1f62f58b772f9647eccdb69a5d2eaa1e"
+        "file": "cbdf27340bb863f640a588c2c473de0b.cab",
+        "size": 289456,
+        "md5": "cbdf27340bb863f640a588c2c473de0b"
        },
        {
         "name": "3.cab",
@@ -541,30 +541,30 @@
        },
        {
         "name": "4.cab",
-        "file": "5922642a17c96d013713d97435fafc1b.cab",
-        "size": 554132,
-        "md5": "5922642a17c96d013713d97435fafc1b"
+        "file": "9af70803a814bdc88e2d8091c34e4f9d.cab",
+        "size": 2382644,
+        "md5": "9af70803a814bdc88e2d8091c34e4f9d"
        },
        {
         "name": "5.cab",
-        "file": "555000413614ea6e89eca8539d98d046.cab",
-        "size": 682560,
-        "md5": "555000413614ea6e89eca8539d98d046"
+        "file": "3fadfffa0810a476853e7e1ac5807388.cab",
+        "size": 2511616,
+        "md5": "3fadfffa0810a476853e7e1ac5807388"
        },
        {
         "name": "6.cab",
-        "file": "48dcde3dabd914c7cc109b08b5fc2cf2.cab",
-        "size": 275136,
-        "md5": "48dcde3dabd914c7cc109b08b5fc2cf2"
+        "file": "ac53ea4536e634b2a2363235aaa167aa.cab",
+        "size": 356352,
+        "md5": "ac53ea4536e634b2a2363235aaa167aa"
        },
        {
         "name": "7.cab",
-        "file": "dab3dc4386efa07da7eb7cdf53361e7f.cab",
-        "size": 1849872,
-        "md5": "dab3dc4386efa07da7eb7cdf53361e7f"
+        "file": "1bd299d0ce5bcac98724bd2a5cd33ff9.cab",
+        "size": 4418688,
+        "md5": "1bd299d0ce5bcac98724bd2a5cd33ff9"
        }
       ],
-      "file": "b57e1a2c80b49be11a09d1237d05b4fe.pack",
+      "file": "d11b152b06e3990d387d266fd3faebbc.pack",
       "size": 40605
      },
      "stock": {
@@ -582,9 +582,9 @@
      "changed": [
       {
        "name": "texture_ferrari_296_gtb_alpha.sba",
-       "file": "176571d77aa1a4996a1ea82c1932bcd1.sba",
-       "size": 1176548,
-       "md5": "176571d77aa1a4996a1ea82c1932bcd1"
+       "file": "07a2511732f92c28014a946abc2caf4b.sba",
+       "size": 1228740,
+       "md5": "07a2511732f92c28014a946abc2caf4b"
       },
       {
        "name": "texture_ferrari_296_gtb_alpha_normal.sba",
@@ -594,15 +594,15 @@
       },
       {
        "name": "texture_ferrari_296_gtb_alpha_reflection.sba",
-       "file": "a6cdc906afb24f6376ce2aca36cb36fe.sba",
-       "size": 8732,
-       "md5": "a6cdc906afb24f6376ce2aca36cb36fe"
+       "file": "1571573a6a3f33052bed3a94b4e0a1b0.sba",
+       "size": 9276,
+       "md5": "1571573a6a3f33052bed3a94b4e0a1b0"
       },
       {
        "name": "texture_ferrari_296_gtb_grill.sba",
-       "file": "6cd425593b864375c7ccbf368e1ca425.sba",
-       "size": 554132,
-       "md5": "6cd425593b864375c7ccbf368e1ca425"
+       "file": "bf5ab17a55ae48baa2b05562f89639c2.sba",
+       "size": 2382644,
+       "md5": "bf5ab17a55ae48baa2b05562f89639c2"
       },
       {
        "name": "texture_ferrari_296_gtb_grill_normal.sba",
@@ -612,27 +612,27 @@
       },
       {
        "name": "texture_ferrari_296_gtb_grill_reflection.sba",
-       "file": "60892753e8eef9ea2090463e9fd89140.sba",
-       "size": 16524,
-       "md5": "60892753e8eef9ea2090463e9fd89140"
+       "file": "a82bb287391dbf917ed042d96b59f215.sba",
+       "size": 18236,
+       "md5": "a82bb287391dbf917ed042d96b59f215"
       },
       {
        "name": "texture_ferrari_296_gtb_headlight_additive.sba",
-       "file": "b5a10c7e45ee91c993450835da60e918.sba",
-       "size": 162944,
-       "md5": "b5a10c7e45ee91c993450835da60e918"
+       "file": "5d424744c35b696aee3e431b57f4c345.sba",
+       "size": 242448,
+       "md5": "5d424744c35b696aee3e431b57f4c345"
       },
       {
        "name": "texture_ferrari_296_gtb_interior.sba",
-       "file": "5922642a17c96d013713d97435fafc1b.sba",
-       "size": 554132,
-       "md5": "5922642a17c96d013713d97435fafc1b"
+       "file": "9af70803a814bdc88e2d8091c34e4f9d.sba",
+       "size": 2382644,
+       "md5": "9af70803a814bdc88e2d8091c34e4f9d"
       },
       {
        "name": "texture_ferrari_296_gtb_misc.sba",
-       "file": "cef6ebbe4d51cece84223998379da3c2.sba",
-       "size": 1677228,
-       "md5": "cef6ebbe4d51cece84223998379da3c2"
+       "file": "2f81f70ab68fd7478afc82d19cff9e52.sba",
+       "size": 4246040,
+       "md5": "2f81f70ab68fd7478afc82d19cff9e52"
       },
       {
        "name": "texture_ferrari_296_gtb_misc_reflection.sba",
@@ -648,9 +648,9 @@
       },
       {
        "name": "texture_wheel_ferrari_296_gtb_blur.sba",
-       "file": "1f62f58b772f9647eccdb69a5d2eaa1e.sba",
-       "size": 490000,
-       "md5": "1f62f58b772f9647eccdb69a5d2eaa1e"
+       "file": "cbdf27340bb863f640a588c2c473de0b.sba",
+       "size": 289456,
+       "md5": "cbdf27340bb863f640a588c2c473de0b"
       },
       {
        "name": "texture_wheel_ferrari_296_gtb_blur_reflection.sba",
@@ -665,23 +665,23 @@
      "sku": "",
      "tags": "cars_ferrari_296_gtb full_game rest_of_game",
      "mod": {
-      "length": 144847,
-      "installed": 27426816,
-      "truncated": 144847,
-      "md5": "2d57a860e8665e24980dad400a180bab",
+      "length": 140439,
+      "installed": 27484160,
+      "truncated": 140439,
+      "md5": "ee25618c25be364a21412fd2050fc141",
       "hashes": [
-       "2d57a860e8665e24980dad400a180bab"
+       "ee25618c25be364a21412fd2050fc141"
       ],
       "cabs": [
        {
         "name": "1.cab",
-        "file": "507b1802581a577707f8b3fda1053814.cab",
-        "size": 27423568,
-        "md5": "507b1802581a577707f8b3fda1053814"
+        "file": "794a633778778d803185bf5722b427a6.cab",
+        "size": 27480868,
+        "md5": "794a633778778d803185bf5722b427a6"
        }
       ],
-      "file": "2d57a860e8665e24980dad400a180bab.pack",
-      "size": 144847
+      "file": "ee25618c25be364a21412fd2050fc141.pack",
+      "size": 140439
      },
      "stock": {
       "length": 1512272,
@@ -726,10 +726,10 @@
      }
     }
    ],
-   "version": "199f33a0b2",
-   "updated": "2026-11-09",
-   "size_changed": 4730096,
-   "size_mod": 33258784,
+   "version": "9390a50664",
+   "updated": "2026-11-21",
+   "size_changed": 10889340,
+   "size_mod": 39470924,
    "size_stock": 2852369
   },
   {
