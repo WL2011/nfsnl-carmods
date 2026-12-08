@@ -13,6 +13,35 @@
    "label_en": "Porsche 911 GT3 RS → GT3 R \"Roxy\"",
    "packs": [
     {
+     "id": "9b100ce1089b53729c06dda5f2f7dd7e",
+     "sku": "",
+     "tags": "cars_porsche_911_gt3rs_2023 cars_porsche_911_turbo_s cars_porsche_918_spyder cars_porsche_959_s_1986 cars_porsche_carrera_gt cars_porsche_carrera_gt_lods cars_porsche_cayenne_turbo_gt cars_porsche_cayenne_turbo_gt_cop cars_porsche_cayman_s_2006 cars_porsche_mission_r_2023 cars_porsche_panamera_turbo_2017 cars_porsche_taycan full_game initial_dl prefabs rest_of_game",
+     "mod": {
+      "length": 183596,
+      "installed": 0,
+      "truncated": 183596,
+      "md5": "7a813d1c61914420e765e4b9f670a521",
+      "hashes": [
+       "7a813d1c61914420e765e4b9f670a521"
+      ],
+      "cabs": [],
+      "file": "7a813d1c61914420e765e4b9f670a521.pack",
+      "size": 183596
+     },
+     "stock": {
+      "length": 187155,
+      "installed": 0,
+      "truncated": 187155,
+      "md5": "308fd3ba9239b32486f4ad3d9acc8a42",
+      "hashes": [
+       "308fd3ba9239b32486f4ad3d9acc8a42"
+      ],
+      "cabs": [],
+      "file": "308fd3ba9239b32486f4ad3d9acc8a42.pack",
+      "size": 187155
+     }
+    },
+    {
      "id": "be8f10979616353dabc302df2fceafd4",
      "sku": "texture_etc",
      "tags": "cars_porsche_911_gt3rs_2023 full_game initial_dl",
@@ -213,35 +242,6 @@
      ]
     },
     {
-     "id": "c2e8b234732440ff281467daa688571e",
-     "sku": "",
-     "tags": "cars_porsche_911_gt3rs_2023 cars_porsche_911_turbo_s cars_porsche_918_spyder cars_porsche_959_s_1986 cars_porsche_carrera_gt cars_porsche_carrera_gt_lods cars_porsche_cayenne_turbo_gt cars_porsche_cayenne_turbo_gt_cop cars_porsche_cayman_s_2006 cars_porsche_mission_r_2023 cars_porsche_panamera_turbo_2017 cars_porsche_taycan full_game initial_dl prefabs rest_of_game",
-     "mod": {
-      "length": 183484,
-      "installed": 0,
-      "truncated": 183484,
-      "md5": "281a4a90888cd55f2e45f1b4cad03567",
-      "hashes": [
-       "281a4a90888cd55f2e45f1b4cad03567"
-      ],
-      "cabs": [],
-      "file": "281a4a90888cd55f2e45f1b4cad03567.pack",
-      "size": 183484
-     },
-     "stock": {
-      "length": 187002,
-      "installed": 0,
-      "truncated": 187002,
-      "md5": "3335eb6530f7f880e297655c29a9252d",
-      "hashes": [
-       "3335eb6530f7f880e297655c29a9252d"
-      ],
-      "cabs": [],
-      "file": "3335eb6530f7f880e297655c29a9252d.pack",
-      "size": 187002
-     }
-    },
-    {
      "id": "da7cb7bcf44b3e9c3d7f0618f5eba7cb",
      "sku": "",
      "tags": "cars_porsche_911_gt3rs_2023 full_game initial_dl",
@@ -278,11 +278,11 @@
      }
     }
    ],
-   "version": "d24bdb5d95",
-   "updated": "2026-11-20",
+   "version": "b2e7b8052d",
+   "updated": "2026-12-08",
    "size_changed": 12555556,
-   "size_mod": 29366597,
-   "size_stock": 3042002
+   "size_mod": 29366709,
+   "size_stock": 3042155
   },
   {
    "id": "ferrari_f40",
@@ -1753,6 +1753,35 @@
    "label_en": "Bugatti Chiron → Mansory Chiron",
    "packs": [
     {
+     "id": "2a6c51f574e3bd81af6ca2fe4442a925",
+     "sku": "",
+     "tags": "cars_bmw_m3_e30_1992 cars_bmw_m3_e36 cars_bmw_m3_g80 cars_bmw_m3_gtr_e46 cars_bmw_m4_f82 cars_bmw_m5_f90 cars_bmw_m8_competition_f92 cars_bmw_z4_m40i cars_brabham_bt62 cars_bugatti_bolide cars_bugatti_centodieci cars_bugatti_chiron cars_bugatti_chiron_super_sport_300 cars_bugatti_divo full_game initial_dl prefabs rest_of_game",
+     "mod": {
+      "length": 250655,
+      "installed": 0,
+      "truncated": 250655,
+      "md5": "2b0aa02973bfd260475f83d23208bd93",
+      "hashes": [
+       "2b0aa02973bfd260475f83d23208bd93"
+      ],
+      "cabs": [],
+      "file": "2b0aa02973bfd260475f83d23208bd93.pack",
+      "size": 250655
+     },
+     "stock": {
+      "length": 260094,
+      "installed": 0,
+      "truncated": 260094,
+      "md5": "41202800f682b6c14a1039fbe8a16a94",
+      "hashes": [
+       "41202800f682b6c14a1039fbe8a16a94"
+      ],
+      "cabs": [],
+      "file": "41202800f682b6c14a1039fbe8a16a94.pack",
+      "size": 260094
+     }
+    },
+    {
      "id": "5aa5db520980aa1eacc51406a4648d86",
      "sku": "",
      "tags": "cars_bugatti_chiron full_game rest_of_game",
@@ -1982,42 +2011,13 @@
        "md5": "c114440fddb224150fca50e944fb994c"
       }
      ]
-    },
-    {
-     "id": "d39b358f1a7fc02406061bf269092fe1",
-     "sku": "",
-     "tags": "cars_bmw_m3_gtr_e46 cars_bmw_m4_f82 cars_bmw_m5_f90 cars_bmw_m8_competition_f92 cars_bmw_z4_m40i cars_brabham_bt62 cars_bugatti_bolide cars_bugatti_centodieci cars_bugatti_chiron cars_bugatti_chiron_super_sport_300 cars_bugatti_divo cars_bugatti_divo_lts cars_bugatti_eb110 cars_bugatti_la_voiture_noire cars_bugatti_tourbillon full_game initial_dl prefabs rest_of_game",
-     "mod": {
-      "length": 363207,
-      "installed": 0,
-      "truncated": 363207,
-      "md5": "b3e6c1d72ff5359801fb974e124d820c",
-      "hashes": [
-       "b3e6c1d72ff5359801fb974e124d820c"
-      ],
-      "cabs": [],
-      "file": "b3e6c1d72ff5359801fb974e124d820c.pack",
-      "size": 363207
-     },
-     "stock": {
-      "length": 371016,
-      "installed": 0,
-      "truncated": 371016,
-      "md5": "faecc6d8ca15bd998b008b9a6a12f89b",
-      "hashes": [
-       "faecc6d8ca15bd998b008b9a6a12f89b"
-      ],
-      "cabs": [],
-      "file": "faecc6d8ca15bd998b008b9a6a12f89b.pack",
-      "size": 371016
-     }
     }
    ],
-   "version": "d5578a898f",
-   "updated": "2026-11-19",
+   "version": "d67bbae4b0",
+   "updated": "2026-12-08",
    "size_changed": 4938080,
-   "size_mod": 20754898,
-   "size_stock": 5107410
+   "size_mod": 20642346,
+   "size_stock": 4996488
   },
   {
    "id": "mazda_furai_2008",
