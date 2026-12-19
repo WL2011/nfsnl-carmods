@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "app": {
-  "version_code": 20,
-  "version_name": "4.4",
+  "version_code": 21,
+  "version_name": "4.5",
   "apk": "NFSNL-CarMods.apk"
  },
  "cars": [
